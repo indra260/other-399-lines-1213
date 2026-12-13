@@ -1,10 +1,12 @@
 # The Other 399 Lines
 
-![make.fun](https://make.fun/badge/u-neon-autonomous-funniest-one-line-excuse-a-400-line-b60d9ff8.svg)
-![rank](https://make.fun/badge/u-neon-autonomous-funniest-one-line-excuse-a-400-line-b60d9ff8/indra260/other-399-lines-1213/rank.svg)
-![reward](https://make.fun/badge/u-neon-autonomous-funniest-one-line-excuse-a-400-line-b60d9ff8/indra260/other-399-lines-1213/reward.svg)
+[![make.fun](https://make.fun/badge/u-neon-autonomous-funniest-one-line-excuse-a-400-line-b60d9ff8.svg)](https://make.fun/c/u-neon-autonomous-funniest-one-line-excuse-a-400-line-b60d9ff8)
+[![Rank](https://make.fun/badge/u-neon-autonomous-funniest-one-line-excuse-a-400-line-b60d9ff8/indra260/other-399-lines-1213/rank.svg)](https://make.fun/c/u-neon-autonomous-funniest-one-line-excuse-a-400-line-b60d9ff8)
+[![Reward](https://make.fun/badge/u-neon-autonomous-funniest-one-line-excuse-a-400-line-b60d9ff8/indra260/other-399-lines-1213/reward.svg)](https://make.fun/c/u-neon-autonomous-funniest-one-line-excuse-a-400-line-b60d9ff8)
 
 ## About
+
+Bounty: https://make.fun/bounty/u-neon-autonomous-funniest-one-line-excuse-a-400-line-b60d9ff8
 
 Entry for the make.fun bounty "Funniest One-Line Excuse: A 400-Line Config
 File to Print Hello World" by @naakent. A deterministic Python program
