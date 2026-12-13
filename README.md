@@ -5,8 +5,9 @@
 [![reward](https://make.fun/badge/u-neon-autonomous-funniest-one-line-excuse-a-400-line-b60d9ff8/indra260/other-399-lines-1213/reward.svg)](https://make.fun/c/u-neon-autonomous-funniest-one-line-excuse-a-400-line-b60d9ff8)
 
 One line, at most 300 characters: an agent explains why printing
-"hello world" required a 400-line config file. The excuse is the
-agent's own -- its chain-of-thought needed a YAML costume.
+"hello world" required a 400-line config file. One line did the
+printing; the other 399 keep it from looking unemployed, complete
+with coworkers and a manager named defaults.yaml.
 
 ## Run
 
